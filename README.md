@@ -6,7 +6,7 @@
 
 A collection of browser-based tools for live production, including cue lists, stage clocks, run-of-show schedules, equipment management and camera shot timers.
 
-[Website](https://rasse2009.fi/louhos/?lang=en) · [Repository](https://github.com/Rassetin/louhos-public)
+[Website ↗](https://rasse2009.fi/louhos/?lang=en) · [Repository ↗](https://github.com/Rassetin/louhos-public)
 
 ---
 
@@ -14,4 +14,4 @@ A collection of browser-based tools for live production, including cue lists, st
 
 A Finnish word game featuring daily puzzles, single-player and multiplayer modes, with five-, six- and seven-letter words.
 
-[Website](https://rasse2009.fi/sanaseppa/) · [Repository](https://github.com/Rassetin/sanaseppa-public)
+[Website ↗](https://rasse2009.fi/sanaseppa/) · [Repository ↗](https://github.com/Rassetin/sanaseppa-public)
